@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petal Café Garden – Game Planner</title>
+
+<style>
+:root {
+  --bg: #fff4f8;
+  --card: #ffffff;
+  --primary: #f59bbd;
+  --secondary: #8fd3c7;
+  --text: #5a4a4a;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  padding: 22px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  opacity: 0.8;
+}
+
+.section {
+  background: var(--card);
+  margin: 16px;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 1.35rem;
+  color: var(--primary);
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* PROGRESS MOCK (DESIGN ONLY) */
+.progress-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.progress-container {
+  position: relative;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+}
+
+.circle svg {
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 12;
+}
+
+.circle-progress {
+  fill: none;
+  stroke: var(--secondary);
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-dasharray: 314;
+  stroke-dashoffset: 160;
+}
+
+.circle-text {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+small {
+  opacity: 0.7;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌱 Petal Café Garden</h1>
+  <p>Grow gently • Serve warmly • Relax deeply</p>
+</header>
+
+<div class="section">
+  <h2>🎮 Game Overview</h2>
+  <ul>
+    <li><strong>Genre:</strong> Cozy Idle Management (Mobile-first)</li>
+    <li><strong>Core Fantasy:</strong> Running a tiny café powered by flowers</li>
+    <li><strong>Player Emotion:</strong> Calm, cared-for, soft satisfaction</li>
+    <li><strong>Conflict:</strong> None — only patience & planning</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🔁 Core Game Loop</h2>
+  <ul>
+    <li>Plant flowers in café garden</li>
+    <li>Wait / idle for growth</li>
+    <li>Harvest ingredients</li>
+    <li>Craft drinks & pastries</li>
+    <li>Serve cute animal customers</li>
+    <li>Earn coins → expand café</li>
+    <li>Repeat cozy loop</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🌸 Garden System</h2>
+  <ul>
+    <li>Flower types: Rose, Daisy, Lavender, Mint</li>
+    <li>Growth is time-based (idle-friendly)</li>
+    <li>No failure states — flowers never die</li>
+    <li>Visual feedback: bloom, sway, sparkle</li>
+  </ul>
+
+  <div class="progress-wrapper">
+    <div class="progress-container">
+      <div class="circle-text">50%</div>
+      <div class="circle">
+        <svg width="120" height="120">
+          <circle cx="60" cy="60" r="50" class="circle-bg"/>
+          <circle cx="60" cy="60" r="50" class="circle-progress"/>
+        </svg>
+      </div>
+    </div>
+    <small>Design mock: Flower growth progress</small>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🍵 Crafting System</h2>
+  <ul>
+    <li>Flowers convert into drinks & sweets</li>
+    <li>Simple recipes (1–3 ingredients)</li>
+    <li>No timers while crafting (instant)</li>
+    <li>Visual joy > complexity</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🐾 Customer System</h2>
+  <ul>
+    <li>Animal customers (cats, bunnies, foxes)</li>
+    <li>Each has favorite drinks</li>
+    <li>Happy customers leave hearts & tips</li>
+    <li>No angry states — waiting is forgiving</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🏡 Café Progression</h2>
+  <ul>
+    <li>Unlock tables, plants, decorations</li>
+    <li>Visual upgrades > power upgrades</li>
+    <li>Café becomes fuller & livelier</li>
+    <li>Background changes with progress</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>📱 Mobile UX Rules</h2>
+  <ul>
+    <li>One-thumb friendly</li>
+    <li>Tap to plant / harvest<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petal Café Garden – Game Planner</title>
+
+<style>
+:root {
+  --bg: #fff6fb;
+  --card: #ffffff;
+  --primary: #f2a1c2;
+  --secondary: #9fd8c8;
+  --text: #5b4b4b;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  padding: 24px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  opacity: 0.8;
+}
+
+.section {
+  background: var(--card);
+  margin: 16px;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 1.35rem;
+  color: var(--primary);
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* DESIGN-ONLY PROGRESS MOCK */
+.progress-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.progress-container {
+  position: relative;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+}
+
+.circle svg {
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 12;
+}
+
+.circle-progress {
+  fill: none;
+  stroke: var(--secondary);
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-dasharray: 314;
+  stroke-dashoffset: 140;
+}
+
+.circle-text {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+small {
+  opacity: 0.7;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌱 Petal Café Garden</h1>
+  <p>Grow with care • Serve with love • Relax together</p>
+</header>
+
+<div class="section">
+  <h2>🎮 Game Concept</h2>
+  <ul>
+    <li><strong>Main Idea:</strong> A tiny garden behind a cozy café</li>
+    <li>You grow plants to create food & drinks</li>
+    <li>Everything you make is sold directly to customers</li>
+    <li>No rushing, no pressure — just gentle progress</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🔁 Core Gameplay Loop</h2>
+  <ul>
+    <li>🌼 Plant seeds (flowers, fruits, herbs)</li>
+    <li>💧 Water & wait using soft idle timers</li>
+    <li>🍹 Craft drinks (tea, juice, smoothies)</li>
+    <li>🍰 Bake small café treats</li>
+    <li>💰 Sell to customers → earn coins</li>
+    <li>🎀 Upgrade the garden & café</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🌸 Garden System</h2>
+  <ul>
+    <li>Plant types: flowers, fruits, herbs</li>
+    <li>Growth is time-based and idle-friendly</li>
+    <li>Plants never die — neglect only slows growth</li>
+    <li>Visual feedback: sprout → bloom → sparkle</li>
+  </ul>
+
+  <div class="progress-wrapper">
+    <div class="progress-container">
+      <div class="circle-text">65%</div>
+      <div class="circle">
+        <svg width="120" height="120">
+          <circle cx="60" cy="60" r="50" class="circle-bg"/>
+          <circle cx="60" cy="60" r="50" class="circle-progress"/>
+        </svg>
+      </div>
+    </div>
+    <small>Design example: plant growth progress</small>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🍹 Crafting & Baking</h2>
+  <ul>
+    <li>Plants are turned into drinks & treats</li>
+    <li>Simple recipes (1–3 ingredients)</li>
+    <li>Instant crafting — no waiting here</li>
+    <li>Focus on visual satisfaction & cuteness</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🐾 Customer System</h2>
+  <ul>
+    <li>Customers are chibi animals</li>
+    <li>Each animal has a personality</li>
+    <li>Every customer has a favorite drink 🌸</li>
+    <li>Happy customers leave hearts & extra coins</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>💌 Cozy Personal Touch</h2>
+  <ul>
+    <li>The café owner leaves tiny handwritten notes</li>
+    <li>Examples:</li>
+    <li>“I grew this just for you 💕”</li>
+    <li>“Take your time, it’ll bloom soon 🌷”</li>
+    <li>Notes appear during serving or harvesting</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🏡 Upgrades & Progression</h2>
+  <ul>
+    <li>Upgrade garden plots</li>
+    <li>Add café decorations</li>
+    <li>Unlock new recipes & plants</li>
+    <li>Progress is visual, not stressful</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>🎨 Cozy Vibe & Feel</h2>
+  <ul>
+    <li>Pastel color palette</li>
+    <li>Soft background music</li>
+    <li>Gentle animations</li>
+    <li>No stress, no timers, no failure</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>📱 Mobile Design Rules</h2>
+  <ul>
+    <li>One-thumb friendly</li>
+    <li>Tap to plant, harvest, serve</li>
+    <li>Hold to water or care</li>
+    <li>Offline idle progress supported</li>
+  </ul>
+</div>
+
+</body>
+</html>serve</li>
+    <li>Hold for “care” moments</li>
+    <li>Offline idle progression</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>💗 Monetization & Longevity</h2>
+  <ul>
+    <li>Cosmetics only (tables, pots, outfits)</li>
+    <li>Optional ads for gentle boosts</li>
+    <li>Seasonal flowers & drinks</li>
+    <li>Daily cozy goals</li>
+    <li>Screenshot / share café mode</li>
+  </ul>
+</div>
+
+</body>
+      </html>
